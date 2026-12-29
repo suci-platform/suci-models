@@ -1,0 +1,6 @@
+source: https://huggingface.co/microsoft/Phi-4-mini-instruct at revision cfbefacb99257ffa30c83adab238a50856ac3083 (licence MIT, LICENSE copied here)
+source sha256: model-00001-of-00002.safetensors bc703090b63eda16f639fa4de7ac54635c23105ab1da2f6ec4d3403151d38ee6
+               model-00002-of-00002.safetensors 7ff79b9d2d31076bac2663393451f6530f4fc8ca49b09002116c92c373dba983
+               tokenizer.json 382cc235b56c725945e149cc25f191da667c836655efd0857b004320e90e91ea (all other files matched their git hashes)
+converted by: llama.cpp v1.2.0 (commit 7b923e60af99239b876f33c192b736623ab573cf), convert_hf_to_gguf.py --outtype bf16, then llama-quantize Q4_K_M
+gguf sha256: 791720016e014bea62ad5ede224d8fc7dab0ea473051c222ea14af108a55924e

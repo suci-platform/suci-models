@@ -12,3 +12,8 @@ Design: suci-docs `design/Bundled_LLM.md`.
 | Model | Role | Licence |
 |---|---|---|
 | multilingual-e5-small (rev 614241f622f53c4eeff9890bdc4f31cfecc418b3) | embedding (default) | MIT |
+| phi-4-mini-instruct-q4km (rev cfbefacb99257ffa30c83adab238a50856ac3083, GGUF Q4_K_M, our conversion) | language model (bundled default, S13; Tier 3 in English only) | MIT |
+
+`runtime/` is reserved: `runtime/<runtime>/<platform>/` holds the program that runs a model, not a model. `runtime/llama-server-v1.2.0/<platform>/`
+is llama.cpp's `llama-server` (MIT) for the bundled language model: `llama-runtime.zip`, `runtime.json` (every file in the zip with its SHA-256),
+`LICENSE`, `THIRD-PARTY.txt`, `PROVENANCE.txt` and `pieces.json`. How each is built: suci-server `tools/llama-runtime/README.md`.
